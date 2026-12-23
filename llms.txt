@@ -1,0 +1,44 @@
+# Kubra Bakan — Computational Designer & Architect
+
+> Personal website and professional profile of Kubra Bakan (Kübra Bakan), a Computational Designer and Architect based in Greater Istanbul, Türkiye, open to remote roles. M.Sc. in Architectural Design Computing, Istanbul Technical University.
+
+## Profile
+- Name: Kubra Bakan (Kübra Bakan)
+- Role: Computational Designer & Architect
+- Location: Greater Istanbul, Türkiye
+- Availability: Open to remote Computational Designer roles
+- Languages: Turkish (native), English (C1)
+- Email: arch.kubakan@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kubrabakann/
+- GitHub: https://github.com/kubrabakann
+
+## Core expertise
+- Computational design and parametric design: Rhino, Grasshopper, Python scripting integrated into Grasshopper, design automation
+- Digital fabrication: fabrication-aware geometry, computational design-to-production workflows
+- Structural steel and installation methods: technical tenders, method statements, erection/lifting/launching methodologies, heavy lifting and ILM, time-based 3D stage visualization
+- Architecture and BIM: Revit, AutoCAD, BIM, technical drawing, multidisciplinary coordination
+
+## Experience
+- Design Office Architect, Tahincioğlu (Dec 2025 – Present), Istanbul: Nidapark İstinye luxury residential development; architectural, MEP and infrastructure shop drawings; site coordination.
+- Tender & Method Statement Engineer, Metal Yapı Eng&Const. (Jun 2024 – Oct 2025), Istanbul: international structural steel and façade projects including The Vault (NEOM Trojena), Mirage Visitor Center, The Cube, The Bow, Grand Mosque Diriyah, Dubai Holding Headquarters, Luton Town Stadium, MBS Stadium and Ivory Coast Bridges.
+- Researcher & Design Architect, Kapsül Teknoloji Platformu (Jul 2021 – Jun 2023), Konya: interior architecture, 3D modeling and rendering, site implementation follow-up.
+- Architect Intern, ARDIÇ Mimarlık (Jun 2020 – Jul 2020), Konya: measured survey, restitution and restoration drawings.
+
+## Education
+- Istanbul Technical University — Master of Architecture (MArch), Architectural Design Computing, Feb 2023 – Dec 2025.
+  Thesis: "Post-Disaster Temporary Living Spaces Design: A Computational Design-Based Analysis Study to Increase Spatial Efficiency." Built a Cellular Automata-based generative design system in Grasshopper with a Python code block; case studies with AFAD Istanbul Provincial Directorate in three reserve areas (Eyüpsultan, Maltepe). Results: 3.5%–13.3% more container capacity and up to 35% more green area.
+- Selçuk University — Bachelor of Architecture, Architecture, 2016 – 2021.
+
+## Publications
+- Gün, A., Pak, B., & Bakan, K. (2025). "Empowering communities through social design practices: Lessons learned from post-disaster practices in Türkiye." A|Z ITU Journal of the Faculty of Architecture, 22(1), 233–259. https://doi.org/10.58278/0.2025.73
+- Bakan, K., & Gün, A. (2023). "Innovative Design Approaches for Educational Facilities in Post-Disaster Earthquake Zones." 15th 4T Design and Design History Symposium, 12–14 October 2023, Istanbul.
+
+## Honours and volunteering
+- Equal 3rd Prize — Afetlere Karşı Dirençli Şehirler İçin Fikir Maratonu (Idea Marathon for Disaster-Resilient Cities), MİMARDER, Şehirli Derneği & İstanbul BTC, September 2023.
+- Volunteer Design Researcher, AFAD İstanbul İl Müdürlüğü (Jan 2026 – Present): moving the thesis generative design model toward implementation in Istanbul reserve areas.
+
+## Links
+- Website: https://kubrabakann.github.io/
+- Thesis (Polen, ITU): https://polen.itu.edu.tr/items/920ff531-a347-4ef7-bf59-fdb90c8b561a
+- Article DOI: https://doi.org/10.58278/0.2025.73
+- Arkitera coverage: https://www.arkitera.com/haber/afetlere-karsi-direncli-sehirler-icin-fikir-maratonu-yarismasi-sonuclandi/
